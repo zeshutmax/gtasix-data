@@ -6,9 +6,9 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "citeAs": "GTA VI HOW (2026). GTA 6 facts with status, sources and check dates. https://gtasix.how/data/ (CC BY 4.0, checked 27 November 2026)",
-  "generatedAt": "2026-12-07T20:07:31.766Z",
-  "lastChecked": "2026-11-27",
+  "citeAs": "GTA VI HOW (2026). GTA 6 facts with status, sources and check dates. https://gtasix.how/data/ (CC BY 4.0, checked 8 December 2026)",
+  "generatedAt": "2026-12-08T18:07:19.135Z",
+  "lastChecked": "2026-12-08",
   "statusLabels": "https://gtasix.how/editorial-policy/#status-labels",
   "disclaimer": "GTA VI HOW is an independent companion guide. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive.",
   "facts": [
@@ -1591,6 +1591,47 @@
       "checkedAt": "2026-11-23",
       "verifiedByUs": true,
       "note": "What the 23 Nov 2026 GTA VI update fixes on PS5 and Xbox Series X|S, the first update after launch, in our words from Rockstar Support's launch updates page. Rockstar dates the notes without a version number; outlets match them to 01.002.002. Opened by us on 23 Nov 2026 at 16:10 UTC."
+    },
+    {
+      "key": "titleUpdate1003001SizeMb",
+      "value": 600,
+      "status": "reported",
+      "sources": [
+        {
+          "name": "Push Square: GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here (Stephen Tailby, 8 Dec 2026)",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+          "tier": "trade"
+        }
+      ],
+      "checkedAt": "2026-12-08",
+      "verifiedByUs": true,
+      "note": "Approximate download size of GTA VI update 1.003.001 on PS5, rolling out through 8 Dec 2026. Push Square (Stephen Tailby, 8 Dec 2026): \"around 600 MB\"; it gives no Xbox size. Opened by us on 8 Dec 2026 at 13:15 UTC."
+    },
+    {
+      "key": "titleUpdate1003001Notes",
+      "value": [
+        "Missions that stopped progressing: Fully Catered (listed twice, crashed on completion), Power Play (objective items couldn't be photographed, whiteboard couldn't be flipped), The Cartel Heist (explosive bags missing from the van after dying)",
+        "Autosaves improved",
+        "Heat haze graphics effect",
+        "Player models appearing merged or invisible",
+        "Player stuck in Joey's Mod Shop",
+        "Clipping through the map when using the in-game phone",
+        "Wanted levels not applied correctly",
+        "Incorrect links on Store Page tiles",
+        "LOD pop-in",
+        "In-game text across supported languages"
+      ],
+      "status": "reported",
+      "sources": [
+        {
+          "name": "Push Square: GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here (Stephen Tailby, 8 Dec 2026)",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+          "tier": "trade"
+        }
+      ],
+      "checkedAt": "2026-12-08",
+      "verifiedByUs": true,
+      "note": "What GTA VI update 1.003.001 fixes, in our words from the patch notes Push Square reproduces from Rockstar Support (8 Dec 2026). Reported until we read Rockstar Support's own article, which is JS-rendered. Opened by us on 8 Dec 2026 at 13:15 UTC."
     }
   ],
   "editions": [
