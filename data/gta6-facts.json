@@ -7,7 +7,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "citeAs": "GTA VI HOW (2026). GTA 6 facts with status, sources and check dates. https://gtasix.how/data/ (CC BY 4.0, checked 8 December 2026)",
-  "generatedAt": "2026-12-08T18:07:19.135Z",
+  "generatedAt": "2026-12-09T08:08:10.767Z",
   "lastChecked": "2026-12-08",
   "statusLabels": "https://gtasix.how/editorial-policy/#status-labels",
   "disclaimer": "GTA VI HOW is an independent companion guide. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive.",
@@ -1284,6 +1284,21 @@
       "checkedAt": "2026-11-18",
       "verifiedByUs": true,
       "note": "Rockstar Support (updated 18 Nov 2026): GTA VI will be available via Xbox Cloud Gaming on Xbox Series X|S and Xbox One consoles, using Xbox Series S graphics settings, and fully supports Remote Play on PlayStation and Xbox consoles."
+    },
+    {
+      "key": "xboxCloudSamsungTv",
+      "value": true,
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "Xbox Wire: Play Grand Theft Auto VI on Your Samsung Smart TV (8 Dec 2026)",
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+          "tier": "primary"
+        }
+      ],
+      "checkedAt": "2026-12-08",
+      "verifiedByUs": true,
+      "note": "Xbox Wire (8 Dec 2026, read by us): GTA VI can be played without a console on select Samsung Smart TVs released from 2021 onward, through the Xbox app and Xbox Cloud Gaming. It needs an Xbox account and a compatible Bluetooth controller; Xbox recommends 20 Mbps or more, wired or 5 GHz Wi-Fi. Owners need not buy it again; streaming runs on Game Pass monthly cloud playtime, purchased cloud playtime, or free with ads. Grand Theft Auto V and Red Dead Redemption 2 join the cloud catalogue. Availability varies by market and TV model."
     },
     {
       "key": "psCloudStreaming",
