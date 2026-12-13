@@ -6,9 +6,9 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "citeAs": "GTA VI HOW (2026). GTA 6 facts with status, sources and check dates. https://gtasix.how/data/ (CC BY 4.0, checked 8 December 2026)",
-  "generatedAt": "2026-12-12T19:07:17.933Z",
-  "lastChecked": "2026-12-08",
+  "citeAs": "GTA VI HOW (2026). GTA 6 facts with status, sources and check dates. https://gtasix.how/data/ (CC BY 4.0, checked 13 December 2026)",
+  "generatedAt": "2026-12-13T13:13:01.893Z",
+  "lastChecked": "2026-12-13",
   "statusLabels": "https://gtasix.how/editorial-policy/#status-labels",
   "disclaimer": "GTA VI HOW is an independent companion guide. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks are trademarks of Take-Two Interactive.",
   "facts": [
@@ -1424,6 +1424,21 @@
       "checkedAt": "2026-11-18",
       "verifiedByUs": true,
       "note": "Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance (Manni L. Perez as Lucia Caminos) and Best Action/Adventure Game. Both outlets list the same eight; thegameawards.com blocked automated checks, so this stays reported."
+    },
+    {
+      "key": "gameAwardsGameOfTheYear",
+      "value": true,
+      "status": "reported",
+      "sources": [
+        {
+          "name": "VGC: The Game Awards 2026: Complete list of winners (11 Dec 2026)",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/",
+          "tier": "trade"
+        }
+      ],
+      "checkedAt": "2026-12-13",
+      "verifiedByUs": true,
+      "note": "VGC (Jordan Middler, 11 Dec 2026) lists Grand Theft Auto VI (Rockstar Games) as Game of the Year and as winner of Game Direction, Narrative, Score and Music, Audio Design, Performance (Manni L. Perez) and Action/Adventure; Best Art Direction went to The Legend of Zelda: Ocarina of Time. VGC says 8 awards in its text but its bolded list shows 7, so no award total is stated here."
     },
     {
       "key": "ps4Playable",
